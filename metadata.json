@@ -1,0 +1,6 @@
+{
+  "name": "Idle Farm Empire",
+  "description": "A beautiful, satisfying, and relaxing idle farming tycoon game. Grow crops, raise animals, build factories, and build your farm empire!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
